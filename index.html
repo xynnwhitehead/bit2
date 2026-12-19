@@ -5,7 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Michael J. Saylor Strategy</title>
 <style>
-body{
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("michael saylor.jfif");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 420px auto;   /* ukuran gambar, sesuaikan */
+  opacity: 0.18;                  /* transparansi, 0.1 - 0.3 */
+  pointer-events: none;           /* biar tidak menghalangi klik */
+  z-index: -1;                    /* di belakang semua konten */
+}
+  body{
   margin:0;background:#0b0714;color:#eee;font-family:Arial,Helvetica,sans-serif;font-size:14px;
 }
 a{color:#f7b955}
